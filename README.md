@@ -110,24 +110,24 @@ graph TB
 
 #### **Backend Components (Python)**
 
-| Component | File | Purpose | Key Features |
-|-----------|------|---------|--------------|
-| **🎭 Orchestrator** | `orchestrator.py` | Autonomous discovery engine | Priority queuing, network expansion, error recovery |
-| **🕷️ Scraper** | `scraper.py` | Stealth web scraping | Playwright integration, rate limiting, session management |
-| **🧮 Analysis Engine** | `analysis_engine.py` | NLP & mathematical analysis | Sentiment analysis, influence metrics, risk assessment |
-| **🤖 ML Engine** | `ml_engine.py` | Machine learning classification | Ensemble models, feature engineering, cross-validation |
-| **🧠 LLM Handler** | `ollama_handler.py` | AI-powered classification | Advanced prompting, structured output, confidence scoring |
-| **🌐 API Server** | `api.py` | REST API endpoints | Profile management, analytics, real-time data |
-| **🗄️ Database** | `database.py` | Data persistence & analytics | Multi-table schema, performance indexes, export functions |
+| Component             | File                 | Purpose                         | Key Features                                              |
+| --------------------- | -------------------- | ------------------------------- | --------------------------------------------------------- |
+| **🎭 Orchestrator**    | `orchestrator.py`    | Autonomous discovery engine     | Priority queuing, network expansion, error recovery       |
+| **🕷️ Scraper**         | `scraper.py`         | Stealth web scraping            | Playwright integration, rate limiting, session management |
+| **🧮 Analysis Engine** | `analysis_engine.py` | NLP & mathematical analysis     | Sentiment analysis, influence metrics, risk assessment    |
+| **🤖 ML Engine**       | `ml_engine.py`       | Machine learning classification | Ensemble models, feature engineering, cross-validation    |
+| **🧠 LLM Handler**     | `ollama_handler.py`  | AI-powered classification       | Advanced prompting, structured output, confidence scoring |
+| **🌐 API Server**      | `api.py`             | REST API endpoints              | Profile management, analytics, real-time data             |
+| **🗄️ Database**        | `database.py`        | Data persistence & analytics    | Multi-table schema, performance indexes, export functions |
 
 #### **Frontend Components (TypeScript React)**
 
-| Component | File | Purpose | Key Features |
-|-----------|------|---------|--------------|
-| **📊 Main Dashboard** | `App.tsx` | Primary interface | Profile filtering, data visualization, export functionality |
-| **🔍 Profile Analysis** | Components | Detailed profile views | Modal displays, metric visualization, tweet analysis |
-| **📈 Analytics Charts** | Components | Data visualization | Real-time statistics, trend analysis, performance metrics |
-| **⚙️ Configuration** | Interfaces | Type definitions | Strong typing, data validation, API integration |
+| Component              | File       | Purpose                | Key Features                                                |
+| ---------------------- | ---------- | ---------------------- | ----------------------------------------------------------- |
+| **📊 Main Dashboard**   | `App.tsx`  | Primary interface      | Profile filtering, data visualization, export functionality |
+| **🔍 Profile Analysis** | Components | Detailed profile views | Modal displays, metric visualization, tweet analysis        |
+| **📈 Analytics Charts** | Components | Data visualization     | Real-time statistics, trend analysis, performance metrics   |
+| **⚙️ Configuration**    | Interfaces | Type definitions       | Strong typing, data validation, API integration             |
 
 #### **Database Schema**
 
@@ -184,12 +184,12 @@ erDiagram
 
 Before installation, ensure you have the following installed:
 
-| Requirement | Version | Purpose | Installation |
-|-------------|---------|---------|--------------|
-| **Python** | 3.8+ | Backend runtime | [Download Python](https://python.org/downloads/) |
-| **Node.js** | 16+ | Frontend development | [Download Node.js](https://nodejs.org/) |
-| **Git** | Latest | Version control | [Download Git](https://git-scm.com/) |
-| **Ollama** | Latest | Local LLM service | [Download Ollama](https://ollama.ai/) |
+| Requirement | Version | Purpose              | Installation                                     |
+| ----------- | ------- | -------------------- | ------------------------------------------------ |
+| **Python**  | 3.8+    | Backend runtime      | [Download Python](https://python.org/downloads/) |
+| **Node.js** | 16+     | Frontend development | [Download Node.js](https://nodejs.org/)          |
+| **Git**     | Latest  | Version control      | [Download Git](https://git-scm.com/)             |
+| **Ollama**  | Latest  | Local LLM service    | [Download Ollama](https://ollama.ai/)            |
 
 ### 🚀 Installation Guide
 
@@ -472,13 +472,13 @@ ENABLE_NETWORK_ANALYSIS=true
 
 #### **25+ Analysis Metrics**
 
-| Category | Metrics | Description |
-|----------|---------|-------------|
-| **Influence** | Influence Score, Network Reach, Follower Quality | Measures actual impact and reach |
-| **Engagement** | Engagement Rate, Interaction Quality, Response Patterns | Analyzes audience interaction |
-| **Authenticity** | Authenticity Score, Bot Risk, Spam Detection | Validates account legitimacy |
-| **Content** | Content Diversity, Hashtag Usage, Link Patterns | Evaluates content strategy |
-| **Specialization** | Crypto Focus, Tech Focus, Industry Keywords | Identifies domain expertise |
+| Category           | Metrics                                                 | Description                      |
+| ------------------ | ------------------------------------------------------- | -------------------------------- |
+| **Influence**      | Influence Score, Network Reach, Follower Quality        | Measures actual impact and reach |
+| **Engagement**     | Engagement Rate, Interaction Quality, Response Patterns | Analyzes audience interaction    |
+| **Authenticity**   | Authenticity Score, Bot Risk, Spam Detection            | Validates account legitimacy     |
+| **Content**        | Content Diversity, Hashtag Usage, Link Patterns         | Evaluates content strategy       |
+| **Specialization** | Crypto Focus, Tech Focus, Industry Keywords             | Identifies domain expertise      |
 
 #### **Classification Categories**
 
@@ -619,13 +619,13 @@ TARGET_INFLUENCERS=100
 
 #### **Performance Metrics**
 
-| Metric | Value | Industry Standard |
-|--------|-------|------------------|
-| Classification Accuracy | 95.3% | 78-85% |
-| Bot Detection Rate | 97.8% | 85-90% |
-| Discovery Speed | 52 profiles/hour | 10-20/hour |
-| False Positive Rate | 2.1% | 8-15% |
-| Data Completeness | 94.7% | 70-80% |
+| Metric                  | Value            | Industry Standard |
+| ----------------------- | ---------------- | ----------------- |
+| Classification Accuracy | 95.3%            | 78-85%            |
+| Bot Detection Rate      | 97.8%            | 85-90%            |
+| Discovery Speed         | 52 profiles/hour | 10-20/hour        |
+| False Positive Rate     | 2.1%             | 8-15%             |
+| Data Completeness       | 94.7%            | 70-80%            |
 
 ## � Tiechnical Deep Dive
 
@@ -1222,18 +1222,18 @@ Currently, the API uses no authentication for local development. For production 
 
 #### **Profile Management**
 
-| Endpoint | Method | Description | Parameters | Response |
-|----------|--------|-------------|------------|----------|
-| `/profiles` | GET | Get all analyzed profiles | `?limit=100&category=Influencer` | `Profile[]` |
-| `/analytics` | GET | System analytics summary | None | `Analytics` |
-| `/health` | GET | API health status | None | `HealthStatus` |
+| Endpoint     | Method | Description               | Parameters                       | Response       |
+| ------------ | ------ | ------------------------- | -------------------------------- | -------------- |
+| `/profiles`  | GET    | Get all analyzed profiles | `?limit=100&category=Influencer` | `Profile[]`    |
+| `/analytics` | GET    | System analytics summary  | None                             | `Analytics`    |
+| `/health`    | GET    | API health status         | None                             | `HealthStatus` |
 
 #### **Profile Analysis**
 
-| Endpoint | Method | Description | Parameters | Response |
-|----------|--------|-------------|------------|----------|
-| `/analyze` | POST | Trigger manual profile analysis | `{"url": "profile_url"}` | `AnalysisTask` |
-| `/export` | GET | Export profile data | `?format=csv&category=Influencer` | `File Download` |
+| Endpoint   | Method | Description                     | Parameters                        | Response        |
+| ---------- | ------ | ------------------------------- | --------------------------------- | --------------- |
+| `/analyze` | POST   | Trigger manual profile analysis | `{"url": "profile_url"}`          | `AnalysisTask`  |
+| `/export`  | GET    | Export profile data             | `?format=csv&category=Influencer` | `File Download` |
 
 ### 📝 API Examples
 
@@ -1324,13 +1324,13 @@ curl -X GET "http://localhost:5000/export?format=json" \
 
 #### **Intelligent Search API**
 
-| Endpoint | Method | Description | Parameters |
-|----------|--------|-------------|------------|
-| `/search/influencers` | POST | Find crypto/tech influencers | `SearchCriteria` |
-| `/search/advertisers` | POST | Find potential advertisers | `SearchCriteria` |
-| `/search/narrative-leaders` | POST | Find narrative leaders | `NarrativeSearch` |
-| `/search/keywords` | POST | Keyword-based search | `KeywordSearch` |
-| `/search/batch` | POST | Batch profile analysis | `BatchRequest` |
+| Endpoint                    | Method | Description                  | Parameters        |
+| --------------------------- | ------ | ---------------------------- | ----------------- |
+| `/search/influencers`       | POST   | Find crypto/tech influencers | `SearchCriteria`  |
+| `/search/advertisers`       | POST   | Find potential advertisers   | `SearchCriteria`  |
+| `/search/narrative-leaders` | POST   | Find narrative leaders       | `NarrativeSearch` |
+| `/search/keywords`          | POST   | Keyword-based search         | `KeywordSearch`   |
+| `/search/batch`             | POST   | Batch profile analysis       | `BatchRequest`    |
 
 #### **Search Examples**
 
@@ -1604,12 +1604,12 @@ def profile_function(func):
 
 #### **System Requirements**
 
-| Component | Minimum | Recommended | Optimal |
-|-----------|---------|-------------|---------|
-| **RAM** | 4GB | 8GB | 16GB+ |
-| **CPU** | 2 cores | 4 cores | 8+ cores |
-| **Storage** | 10GB HDD | 20GB SSD | 50GB+ NVMe |
-| **Network** | 10 Mbps | 50 Mbps | 100+ Mbps |
+| Component   | Minimum  | Recommended | Optimal    |
+| ----------- | -------- | ----------- | ---------- |
+| **RAM**     | 4GB      | 8GB         | 16GB+      |
+| **CPU**     | 2 cores  | 4 cores     | 8+ cores   |
+| **Storage** | 10GB HDD | 20GB SSD    | 50GB+ NVMe |
+| **Network** | 10 Mbps  | 50 Mbps     | 100+ Mbps  |
 
 #### **Performance Tuning**
 
@@ -2192,11 +2192,11 @@ SCRAPING_DELAY_SECONDS=2      # Minimum delay between requests
 ```
 
 #### **Recommended Limits**
-| Use Case | Requests/Hour | Delay (seconds) | Concurrent |
-|----------|---------------|-----------------|------------|
-| **Research** | 30 | 3-5 | 1-2 |
-| **Development** | 50 | 2-3 | 2-3 |
-| **Production** | 100 | 1-2 | 3-5 |
+| Use Case        | Requests/Hour | Delay (seconds) | Concurrent |
+| --------------- | ------------- | --------------- | ---------- |
+| **Research**    | 30            | 3-5             | 1-2        |
+| **Development** | 50            | 2-3             | 2-3        |
+| **Production**  | 100           | 1-2             | 3-5        |
 
 ### 🌍 International Compliance
 
@@ -2248,7 +2248,7 @@ If you encounter misuse of this software or have concerns about compliance:
 ### 📞 Legal Contact
 
 For legal inquiries, compliance questions, or takedown requests:
-- **Email**: legal@turtir-ai.com
+- **Email**: 
 - **Response Time**: 48-72 hours for legal matters
 - **Documentation**: Provide detailed information and evidence
 
@@ -2326,23 +2326,19 @@ SOFTWARE.
 
 ### 📧 Contact Information
 
-- **General Inquiries**: info@turtir-ai.com
-- **Technical Support**: support@turtir-ai.com
-- **Business Partnerships**: partnerships@turtir-ai.com
-- **Legal/Compliance**: legal@turtir-ai.com
 
 ### 🌐 Links
 
 - **GitHub Repository**: https://github.com/turtir-ai/x-analyzer-app
-- **Documentation**: https://docs.turtir-ai.com/x-analyzer-app
+- **Website**: https://www.witevo.com/
 - **Issue Tracker**: https://github.com/turtir-ai/x-analyzer-app/issues
 - **Discussions**: https://github.com/turtir-ai/x-analyzer-app/discussions
 
 ### 💬 Community
 
-- **Discord**: [Join our Discord server](https://discord.gg/turtir-ai)
-- **Twitter**: [@TurtirAI](https://twitter.com/TurtirAI)
-- **LinkedIn**: [Turtir-AI Company Page](https://linkedin.com/company/turtir-ai)
+- **Twitter**: [@TurtirAI](https://x.com/turtirai)
+- **Website**: [Witevo.com](https://www.witevo.com/)
+
 
 ---
 
