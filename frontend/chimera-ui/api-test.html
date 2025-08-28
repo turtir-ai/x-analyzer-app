@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>API Test</title>
+</head>
+<body>
+    <h1>Chimera API Test</h1>
+    <button onclick="testAPI()">Test API</button>
+    <div id="result"></div>
+
+    <script>
+        async function testAPI() {
+            const result = document.getElementById('result');
+            result.innerHTML = 'Testing...';
+            
+            try {
+                console.log('🔄 Testing API connection...');
+                
+                // Test health endpoint
+                const healthResponse = await fetch('http://127.0.0.1:5000/health');
+                const healthData = await healthResponse.json();
+                console.log('✅ Health check:', healthData);
+                
+                // Test profiles endpoint
+                const profilesResponse = await fetch('http://127.0.0.1:5000/profiles');
+                const profilesData = await profilesResponse.json();
+                console.log('✅ Profiles data:', profilesData);
+                
+                result.innerHTML = `
+                    <h3>API Test Results:</h3>
+                    <p><strong>Health Check:</strong> ${healthData.status}</p>
+                    <p><strong>Profiles Count:</strong> ${profilesData.length}</p>
+                    <pre>${JSON.stringify(profilesData, null, 2)}</pre>
+                `;
+                
+            } catch (error) {
+                console.error('❌ API Error:', error);
+                result.innerHTML = `<p style="color: red;">Error: ${error.message}</p>`;
+            }
+        }
+    </script>
+</body>
+</html>
